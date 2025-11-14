@@ -1,4 +1,4 @@
-Esta es otra modificación para el segundo commit
+Modificandolo para forzar conflicto...
 
 \#Modificado en neuva-funcionalidad
 
